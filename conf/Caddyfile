@@ -1,0 +1,3 @@
+n8n.localhost { 
+    reverse_proxy n8n_local:5678
+}
